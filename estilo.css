@@ -17,3 +17,23 @@ nav { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 12px; font-siz
 nav a { color: #e8b84a; }
 footer { padding: 24px 16px 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
 .en { margin-top: 48px; padding-top: 16px; border-top: 2px dashed var(--line); }
+
+/* portada "link en la bio" (scripts/armar_web.py) */
+.lema { margin: 10px 0 0; color: #c9cfdf; font-size: 15px; }
+.hero h1 { margin: 4px 0 8px; }
+.etiqueta { margin: 0; color: var(--accent); font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: .5px; }
+.desc { color: var(--muted); margin: 0 0 16px; }
+.botones, .ep-b { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-block; padding: 8px 14px; border-radius: 999px; font-weight: 700; font-size: 14px; text-decoration: none; color: #fff; }
+.btn.grande { padding: 13px 20px; font-size: 16px; flex: 1 1 200px; text-align: center; }
+.btn.spotify { background: #1a7f43; }
+.btn.youtube { background: #c4302b; }
+.btn:hover { filter: brightness(1.1); }
+.redes { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+.redes a { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 8px 16px; text-decoration: none; font-weight: 600; color: var(--fg); }
+.episodios { list-style: none; padding: 0; margin: 0; }
+.episodios li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 16px;
+  padding: 14px 0; border-bottom: 1px solid var(--line); }
+.ep-t { display: flex; flex-direction: column; min-width: 0; flex: 1 1 260px; }
+.ep-t span { color: var(--muted); font-size: 14px; }
+.mas { margin-top: 20px; }
